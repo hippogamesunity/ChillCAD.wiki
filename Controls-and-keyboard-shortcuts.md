@@ -1,5 +1,3 @@
-# Controls and keyboard shortcuts
-
 ChillCAD supports mouse, keyboard, touch, and pen input. This page lists the
 keyboard shortcuts and gestures for selecting objects, moving the camera,
 transforming shapes, and managing projects.
