@@ -1,0 +1,1 @@
+[Home](Home) · [Controls and shortcuts](Controls-and-keyboard-shortcuts) · [Report an issue](https://github.com/hippogamesunity/ChillCAD/issues) · [Privacy Policy](Privacy-Policy)
