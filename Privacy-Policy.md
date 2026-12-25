@@ -21,37 +21,23 @@ handles that copy under its own privacy policy.
 
 ## Usage statistics and error reports
 
-ChillCAD uses **AppMetrica, an analytics service from Yandex**, to understand
-which tools people use and to find and fix problems. Analytics starts
-automatically when the mobile app runs. The current version does not have an
-in-app analytics opt-out. When a connection is unavailable, reports may be
-stored on the device and sent later.
+ChillCAD uses AppAnalytics, our own analytics system hosted at hippogames.dev, to understand how the app is used, investigate errors, and improve reliability.
 
-This service processes:
+Analytics starts automatically when the app runs. The current version does not have an in-app analytics opt-out. When an internet connection is unavailable, records may be stored on your device and sent later.
 
-- App and device information, such as app version, operating system, device
-  model, screen characteristics, language, installation information, and
-  SDK-generated app or device identifiers.
-- Session information and actions in the app, such as using a tool, creating a
-  type of primitive, or importing or exporting a file format.
-- Crash reports and diagnostics, including error messages, stack traces, and
-  technical information about the app and device at the time of a problem.
-- Your IP address, which is received when the app connects to the service and
-  can be used to determine your country or region.
+We process the following information:
 
-Usage events do not include project names, file paths, model geometry, sketch
-contents, or the contents of imported or exported files. Error reports are
-separate: an error message can contain a file name or path involved in a failed
-operation.
+- **Installation identifier:** a randomly generated identifier stored by ChillCAD to associate sessions and reports with the same installation. This is not an advertising identifier or a hardware serial number.
+- **App and device information:** app version, operating system, device model, processor, memory, graphics capabilities, and screen characteristics.
+- **Usage information:** session timestamps and foreground duration, tools used, types of primitives created, import and export formats, and interactions with review or update dialogs.
+- **Error reports:** error and exception messages, stack traces, timestamps, and associated technical information.
+- **IP address and approximate location:** our server receives your IP address when the app connects. It uses a locally hosted database to determine and store an approximate country, region, and city.
 
-We disable AppMetrica's device-location collection, advertising-identifier
-collection, automatic purchase tracking, and app-open link tracking. ChillCAD
-does not request access to your contacts, camera, microphone, or GPS location
-for modeling or analytics.
+Usage events do not contain project names, file paths, model geometry, sketch contents, or the contents of imported or exported files. Error reports are separate: an error message or stack trace may contain a file name, path, or other information involved in a failed operation. Projects, screenshots, and attachments are not automatically uploaded with analytics reports.
 
-For information about this provider's processing, see the
-[Yandex Privacy Policy](https://yandex.com/legal/confidential/en/) and
-[AppMetrica data protection information](https://appmetrica.yandex.com/docs/en/new-users/data-security).
+AppAnalytics does not collect advertising identifiers or GPS coordinates. ChillCAD does not request access to your contacts, camera, microphone, or device location for analytics. Approximate location is determined from the IP address without requesting Android location permission.
+
+We use this information for analytics, troubleshooting, and improving ChillCAD. We do not sell it or use it for personalized advertising. Our hosting providers may process it on our behalf. Analytics is transmitted over HTTPS.
 
 ## Optional transfer between devices
 
