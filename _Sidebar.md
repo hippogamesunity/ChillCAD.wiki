@@ -1,0 +1,10 @@
+[Home](Home)
+
+- [Getting started](Getting-started)
+- [Modeling and hierarchy](Modeling-and-hierarchy)
+- [Linked objects](Linked-objects)
+- [Projects and files](Projects-and-files)
+- [Controls and shortcuts](Controls-and-keyboard-shortcuts)
+- [AI and MCP](AI-and-MCP)
+- [Download](Download)
+- [Privacy Policy](Privacy-Policy)
